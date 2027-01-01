@@ -1,4 +1,4 @@
-generated_utc 2026-12-31T02:00:47+00:00
+generated_utc 2027-01-01T02:15:02+00:00
 
 === PAPER REPORT (Kelly regime) ===
 
@@ -31,7 +31,7 @@ closed trades n=11 (shadow=7 taken=4; need 30 for Brier/calibration/AUC)
    other           n=0   insufficient sample (need 10)
 
 4. Skip analysis
-   forecasts: trade=12 skip=1000 (model-sourced=1010)
+   forecasts: trade=12 skip=1016 (model-sourced=1026)
    taken hit rate: 9.1% n=11
 
 5. Override analysis
